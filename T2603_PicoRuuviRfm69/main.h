@@ -5,7 +5,7 @@
 
 #define DEBUG_PRINT 
 #define T2601_PICO_RFM69
-#define ENABLE_RFM69
+//#define ENABLE_RFM69
 #include <Arduino.h>
 
 #ifdef ENABLE_RFM69
